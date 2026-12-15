@@ -61,16 +61,38 @@ Use these exact names:
 
 `Attrition` is currently required for training, evaluation, EDA, and threshold tuning. Missing feature values are handled by the pipeline; rows with missing targets are excluded.
 
-## Installation and startup
+## How to start the project
+
+Open PowerShell and run these commands from the project folder:
 
 ```powershell
+cd C:\Users\NITHIN\Desktop\Internship
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Open the local URL printed by Streamlit, usually `http://localhost:8501`.
+What each command does:
+
+1. Creates a Python virtual environment named `.venv`.
+2. Activates the virtual environment.
+3. Installs the project dependencies from `requirements.txt`.
+4. Starts the Streamlit application.
+
+After starting, open the local URL shown in the terminal, usually:
+
+```text
+http://localhost:8501
+```
+
+To stop the application, press `Ctrl + C` in the PowerShell window.
+
+If PowerShell blocks activation, run this once in PowerShell and then activate again:
+
+```powershell
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+```
 
 ## Files
 
