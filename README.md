@@ -4,6 +4,24 @@ An end-to-end HR analytics prototype for Dyashin Technosoft's DSPristine HRMS. T
 
 > The included fallback data is synthetic demo data. Replace it with approved historical data before business use.
 
+## Dashboard Screenshots
+
+### 1. Overview
+![Dashboard Overview](screenshots/overview.png)
+
+### 2. EDA & Key Drivers
+![EDA and Key Drivers](screenshots/eda.png)
+
+### 3. Predict Employee
+![Employee Prediction](screenshots/prediction.png)
+
+### 4. At-Risk Employees
+![At-Risk Employees](screenshots/at-risk.png)
+
+---
+
+
+
 ## What the project does
 
 1. Loads an uploaded CSV. Without one, it uses `data/employee_attrition.csv` if present, or creates reproducible demo data.
